@@ -224,3 +224,9 @@ nav.tzuyu-jump{position:static;display:flex;flex-direction:row;align-items:cente
 @media(max-width:700px){.tzuyu-feature,.tzuyu-hero,.tzuyu-overview,.tzuyu-next,.tzuyu-copy-grid,.tzuyu-grid--two,.tzuyu-grid--three{grid-template-columns:1fr}.tzuyu-hero{padding-top:35px;gap:35px}.tzuyu-feature h2{font-size:57px}.tzuyu-hero h1{font-size:70px}.tzuyu-case h2{font-size:37px}.tzuyu-hero .eyebrow{margin-top:28px}.tzuyu-meta{gap:15px}.tzuyu-feature-image{max-width:440px}.tzuyu-jump{column-gap:20px}.tzuyu-copy-grid{gap:30px}.tzuyu-grid{margin-top:28px;gap:28px}.tzuyu-detail-card h3{font-size:23px}.tzuyu-detail-card>div{padding:24px}.tzuyu-overview,.tzuyu-next{gap:32px}.tzuyu-case .next-project h2{font-size:35px}}
 
 nav.tzuyu-jump a{display:inline-flex;align-items:center;min-height:44px;padding:8px 0;line-height:1.6}
+
+/* Digital product collection and LiveDesk */
+.digital-products-heading{padding-bottom:0}.digital-products-heading+.tzuyu-feature{padding-top:55px}
+.livedesk-example-note{font-size:16px;line-height:1.8;color:var(--muted);border-left:3px solid var(--green);padding:18px 22px;background:#edf5ff;margin:30px 0 0}
+.livedesk-case .tzuyu-hero h1,.livedesk-feature h2{letter-spacing:-4px}
+@media(max-width:700px){.livedesk-case .tzuyu-hero h1{font-size:64px}.livedesk-feature h2{font-size:56px}.digital-products-heading+.tzuyu-feature{padding-top:35px}}
